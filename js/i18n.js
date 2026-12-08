@@ -96,6 +96,7 @@
     "Link com até 3 fotos (Drive, Imgur, WeTransfer...)": { en: "Link with up to 3 photos (Drive, Imgur, WeTransfer...)", es: "Enlace con hasta 3 fotos (Drive, Imgur, WeTransfer...)" },
     "Links auxiliares / fontes (uma por linha)": { en: "Supporting links / sources (one per line)", es: "Enlaces de apoyo / fuentes (uno por línea)" },
     "Enviar matéria": { en: "Submit article", es: "Enviar artículo" },
+    "Os dados deste formulário são enviados à DoggHaüz Records e ficam guardados no Netlify, que hospeda o site. Pra pedir a exclusão: dogghauzrecords@gmail.com": { en: "What you send in this form goes to DoggHaüz Records and is stored on Netlify, which hosts this site. To have it deleted: dogghauzrecords@gmail.com", es: "Los datos de este formulario se envían a DoggHaüz Records y se guardan en Netlify, que aloja el sitio. Para pedir que se borren: dogghauzrecords@gmail.com" },
     "VÍDEOS": { en: "VIDEOS", es: "VÍDEOS" },
     "Aftermovies, sets e lançamentos oficiais.": { en: "Aftermovies, sets and official release videos.", es: "Aftermovies, sets y vídeos oficiales de lanzamiento." },
     "A linha do tempo das showcases \"The Dog House\" pelo Brasil e fora.": { en: 'The timeline of "The Dog House" showcases across Brazil and beyond.', es: 'La línea de tiempo de las showcases "The Dog House" por Brasil y fuera.' },
