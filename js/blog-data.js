@@ -178,7 +178,8 @@
       '<input id="mf-fotos" type="url" placeholder="' + t("Link com até 3 fotos (Drive, Imgur, WeTransfer...)") + '" style="' + inputStyle + '">' +
       '<textarea id="mf-links" rows="2" placeholder="' + t("Links auxiliares / fontes (uma por linha)") + '" style="' + inputStyle + ';resize:vertical"></textarea>' +
       '<button class="btn-w" id="mf-submit" style="width:100%">' + t("Enviar matéria") + "</button>" +
-      '<div id="mf-status" style="font-size:12px;color:#8a8a8a;margin-top:10px;text-align:center"></div>';
+      '<div id="mf-status" style="font-size:12px;color:#8a8a8a;margin-top:10px;text-align:center"></div>' +
+      '<p style="font-size:11.5px;color:#8a8a8a;line-height:1.5;margin-top:12px;text-align:center">' + t("Os dados deste formulário são enviados à DoggHaüz Records e ficam guardados no Netlify, que hospeda o site. Pra pedir a exclusão: dogghauzrecords@gmail.com") + "</p>";
 
     document.getElementById("mf-submit").addEventListener("click", function (e) {
       e.preventDefault();
